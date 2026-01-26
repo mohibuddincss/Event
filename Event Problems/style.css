@@ -1,0 +1,44 @@
+body{
+ background-color: white;
+ color: black;
+ transition: 0.3s;
+}
+
+.dark{
+ background-color: black;
+ color: white;
+
+}
+
+.hide{
+ display: none;
+}
+
+
+#box{
+    width: 150px;
+    height: 150px;
+    margin-top: 10px;
+    border: 2px solid #000;
+}
+
+
+.overlay{
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgb(0,0,0,0.5);
+}
+
+.model{
+    background: white;
+    padding: 20px;
+    width: 300px;
+    margin: 100px auto;
+}
+
+.container{
+    border:1px solid black;
+    padding: 10px;
+    min-height: 40px;
+}
